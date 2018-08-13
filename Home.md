@@ -1,10 +1,15 @@
-Welcome to Nate Lading's GitHub page! Here you will find links and short descriptions of my personal projects, both active and complete, and some projects I played a part in in college. 
+Welcome to Nate Lading's GitHub page! Here you will find links and short descriptions of my personal projects, both active and complete, and some projects I played a part in in college. Enjoy and thanks for visiting!
 
 If you have any comments, questions, or suggestions regarding any of the projects here, feel free to email me.
 
 If you are a prospective employer looking for more examples of professional work, I encourage you to review my [LinkedIn](https://www.linkedin.com/in/nlading/) page.
 
-# Simon [Active]
+# Table of Contents
+1. [Deconstructing Simon](#Deconstructing-Simon)
+
+# Deconstructing Simon 
+
+Status: Active
 
 [Project Home](https://github.com/nlading/simon/wiki)
 
